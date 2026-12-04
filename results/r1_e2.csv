@@ -1,0 +1,8 @@
+quantity,value
+states,240000
+programs_per_state,12
+state_program_pairs,2880000
+disagreements,0
+feasible_pairs,785501
+ms_per_solve_path,0.09448073442868514
+ms_per_solve_arc,0.0972793616890461

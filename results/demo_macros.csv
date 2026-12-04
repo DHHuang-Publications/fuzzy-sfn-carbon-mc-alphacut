@@ -1,0 +1,39 @@
+name,value
+DemoAlphas,"0, 0.2, 0.4, 0.6, 0.8, 1"
+DemoTau,6
+DemoTwoTau,12
+DemoQ,92
+DemoD,4
+DemoB,44
+DemoG,26
+DemoSpread,10
+DemoCostMin,37
+DemoCostMax,48
+DemoEmisMin,12
+DemoEmisMax,31
+DemoAlphaStep,0.2
+DemoStates,"240{,}000"
+DemoBruteTol,10^{-12}
+DemoSolves,3.44
+DemoRstarExact,0.7574
+DemoRstarMC,0.7578
+DemoRstarSE,0.0030
+DemoMaxZ,0.55
+DemoH,"2{,}000"
+DemoK,10
+DemoN,"20{,}000"
+DemoTimeExact,0.04
+DemoTimeMC,6.1
+DemoRcrisp,0.7779
+DemoSampleU,"0.8888, 0.9607, 0.6581, 0.1513, 0.6925, 0.1521, 0.3253, 0.1716"
+DemoSampleX,"(4, 4, 3, 2, 4, 1, 2, 2)"
+DemoSampleUInfeasible,"0, 0.2"
+DemoSampleUFirst,0.4
+DemoSampleSolved,"$\mathcal{M}^{L}_{1}, \mathcal{M}^{L}_{6}$ and $\mathcal{M}^{U}_{1}, \ldots, \mathcal{M}^{U}_{3}$"
+DemoRd,0.7924
+DemoRelaxStates,"2{,}000"
+DemoRelaxChecks,"24{,}000"
+DemoRelaxGap,463
+DemoRelaxGapL,0
+DemoRelaxGapU,463
+DemoConvH,1

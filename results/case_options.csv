@@ -1,0 +1,5 @@
+option,description,R_lower_alpha0,R_upper_alpha0,R_star,delta_R_star,se_delta
+O1,Rail capacity on Duisburg--Mannheim from 4 to 5 units,0.21488000000000002,0.96236,0.7002147272727273,0.0693405454545454,0.0003335980271371952
+O2,Barge on Duisburg--Mannheim with the low-water distribution of Rotterdam--Duisburg,0.19486,0.97542,0.7327347272727274,0.10186054545454544,0.0006376938506832944
+O3,Road capacity on every leg from 6 to 8 units,0.1532,0.9555399999999998,0.6313398181818182,0.00046563636363631253,3.831477572123851e-05
+O4,Capacity of every transshipment arc from 4 to 6 units,0.1532,0.94356,0.6322512727272727,0.0013770909090908613,4.6863183236597325e-05
