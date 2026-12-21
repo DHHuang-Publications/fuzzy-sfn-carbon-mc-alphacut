@@ -18,9 +18,11 @@ This repository is anonymized for peer review.
 | `code/case_study.py` | All numbers, tables and figures of Section 6 |
 | `code/revision_experiments.py` | Experiments of Section 7 and of Remark 1 (dependence, spreads and shapes, grids and defuzzification, scalability, non-fuzzy comparison) |
 | `code/revision_tables.py` | Turns `results/r1_*.csv` into the table rows and number macros of the manuscript |
+| `code/revision2_experiments.py` | Run time of the path-based and the arc-based program on the base corridor, the 6-leg corridor and two grids with 112 arcs each (Section 7.3, Table 19) |
+| `code/revision2_tables.py` | Turns `results/r2_*.csv` into the rows and number macros of Table 19 |
 | `code/smoke_test.py` | 15 tests on small networks |
 | `code/academic_plots_style.py` | Matplotlib style of the figures |
-| `results/` | Raw results written by the scripts (`demo_*.csv`: Section 5; `case_*.csv`: Section 6; `r1_*.csv`: Section 7 and Remark 1) |
+| `results/` | Raw results written by the scripts (`demo_*.csv`: Section 5; `case_*.csv`: Section 6; `r1_*.csv`: Section 7 and Remark 1; `r2_*.csv`: Table 19) |
 
 ## Requirements
 
@@ -42,6 +44,8 @@ python code/demo_example.py               # Section 5 (about 30 s)
 python code/case_study.py                 # Section 6 (uses 6 parallel processes)
 python code/revision_experiments.py all   # Section 7 and Remark 1 (the scalability part takes longest)
 python code/revision_tables.py            # tables and macros of Section 7
+python code/revision2_experiments.py      # Table 19 (about 8 minutes; run without other load)
+python code/revision2_tables.py           # rows and macros of Table 19
 python code/check_consistency.py          # recomputes the example by full enumeration (about 2 s)
 ```
 
@@ -68,4 +72,5 @@ and differ between runs.
 | Section 7.1, dependent barge capacities | `revision_experiments.py e4` | `results/r1_e4*.csv` |
 | Section 7.2, spreads, trapezoidal numbers, grids and defuzzification | `revision_experiments.py e5demo e5case e1demo e1case` | `results/r1_e5_*.csv`, `results/r1_e1_*.csv` |
 | Section 7.3, scalability and non-fuzzy comparison | `revision_experiments.py e3` | `results/r1_e3_*.csv` |
+| Section 7.3, Table 19, run time of the path-based and the arc-based program | `revision2_experiments.py` | `results/r2_timing*.csv` |
 | Section 4.2, agreement of the path-based and arc-based programs on the example | `revision_experiments.py e2` | `results/r1_e2.csv` |

@@ -354,7 +354,7 @@ def check_case():
     low_tail = [sw[(kb0, k)] for k in kgs if float(k) >= kf - 1e-9] + [sw[(kb0, "none")]]
     before = [sw[(kb0, k)] for k in kgs if float(k) < kf - 1e-9]
     check(max(low_tail) - min(low_tail) < 1e-12 and all(v < low_tail[0] for v in before),
-          f"text claim: with the smallest budget R* no longer increases once G >= {kf} Gamma*")
+          f"text claim: with the smallest budget R* takes the same value at every tested cap G >= {kf} Gamma*")
     check(abs(sw[(kb0, kgs[-1])] - float(mac["CaseSweepLooseLow"])) < 5e-5
           and abs(sw[("none", kgs[-1])] - float(mac["CaseSweepLooseNoBudget"])) < 5e-5,
           "loose-cap R* macros equal the sweep csv")
