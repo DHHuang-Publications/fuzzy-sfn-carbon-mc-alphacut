@@ -1,5 +1,7 @@
 # Reliability of stochastic flow networks with fuzzy cost and fuzzy carbon emission: Monte Carlo alpha-cut approach
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25739685.svg)](https://doi.org/10.5281/zenodo.25739685)
+
 Code, input data and raw results for the manuscript
 *Reliability Evaluation of Stochastic Flow Networks with Fuzzy Cost and Fuzzy
 Carbon Emission Constraints: A Monte Carlo alpha-Cut Approach*.
