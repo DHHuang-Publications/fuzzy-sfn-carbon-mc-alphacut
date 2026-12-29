@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "fuzzy-sfn-carbon-mc-alphacut"
+authors:
+  - family-names: Huang
+    given-names: Ding-Hsiang
+    affiliation: "College of Artificial Intelligence, National Yang Ming Chiao Tung University"
+    orcid: "https://orcid.org/0000-0002-8278-0287"
+  - family-names: Chu
+    given-names: Chih-Yuan
+    affiliation: "Department of Industrial Engineering and Enterprise Information, Tunghai University"
+  - family-names: Chang
+    given-names: Ping-Chen
+    affiliation: "Department of Industrial Management, National Taiwan University of Science and Technology"
+license: MIT
+repository-code: "https://github.com/DHHuang-Publications/fuzzy-sfn-carbon-mc-alphacut"
+version: 1.0.0

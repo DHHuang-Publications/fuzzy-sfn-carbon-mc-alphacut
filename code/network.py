@@ -426,7 +426,7 @@ def build_demo_sfn(spread: float = DEMO_SPREAD) -> SFN:
 # if m != m' and a pass-through if m == m'. One flow unit is a batch of
 # CASE_TEU_PER_UNIT TEU carrying CASE_TONNES_PER_UNIT tonnes of cargo.
 #
-# Data sources (paper Table 7):
+# Data sources (paper Tables 9 and 10):
 #   unit costs (EUR per tonne-km, container cargo, price level 2021):
 #     van der Meulen et al. (2023), Cost Figures for Freight Transport, KiM /
 #     Panteia: road LZV 0.099, tractor-trailer 0.125, tractor-trailer break

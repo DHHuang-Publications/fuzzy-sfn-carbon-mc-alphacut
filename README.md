@@ -3,7 +3,9 @@
 Code, input data and raw results for the manuscript
 *Reliability Evaluation of Stochastic Flow Networks with Fuzzy Cost and Fuzzy
 Carbon Emission Constraints: A Monte Carlo alpha-Cut Approach*.
-This repository is anonymized for peer review.
+
+Authors: Ding-Hsiang Huang, Chih-Yuan Chu and Ping-Chen Chang.
+The manuscript was submitted to *Computer Modeling in Engineering & Sciences* (CMES).
 
 ## Contents
 
@@ -33,6 +35,19 @@ a free academic licence is sufficient.
 ```bash
 pip install -r requirements.txt
 ```
+
+## Citation
+
+If you use this code, please cite:
+
+> Ding-Hsiang Huang, Chih-Yuan Chu and Ping-Chen Chang. Reliability Evaluation of
+> Stochastic Flow Networks with Fuzzy Cost and Fuzzy Carbon Emission Constraints:
+> A Monte Carlo alpha-Cut Approach. *Computer Modeling in Engineering & Sciences*
+> (under final review).
+
+## Licence
+
+The code and the results are released under the MIT License (see `LICENSE`).
 
 ## How to reproduce
 
